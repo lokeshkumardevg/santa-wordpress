@@ -1,0 +1,199 @@
+/* Checkout Page - Luxury High-Fidelity */
+.checkout-page-wrap {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 1fr 450px;
+  gap: 80px;
+  align-items: start;
+}
+
+/* Sections */
+.checkout-section {
+  margin-bottom: 60px;
+}
+
+.checkout-section-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--gold);
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.checkout-section-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #eee;
+}
+
+/* Forms */
+.woocommerce-billing-fields__field-wrapper,
+.woocommerce-shipping-fields__field-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-row-wide { grid-column: span 2; }
+
+.checkout-page-wrap label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  color: #888;
+}
+
+.checkout-page-wrap input.input-text,
+.checkout-page-wrap select,
+.checkout-page-wrap textarea {
+  width: 100%;
+  border: 1px solid #e5e5e5;
+  padding: 18px 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  background: #fdfdfd;
+  transition: all 0.3s;
+  border-radius: 0;
+}
+
+.checkout-page-wrap input.input-text:focus {
+  border-color: #111;
+  background: #fff;
+  outline: none;
+}
+
+/* Order Summary Sticky */
+.order-review-wrap {
+  position: sticky;
+  top: 120px;
+  background: #f8f8f8;
+  padding: 40px;
+  border: 1px solid #eee;
+}
+
+.order-review-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #111;
+}
+
+.shop_table.woocommerce-checkout-review-order-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.shop_table.woocommerce-checkout-review-order-table th,
+.shop_table.woocommerce-checkout-review-order-table td {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  font-size: 14px;
+}
+
+.product-name { color: #555; }
+.product-total { font-weight: 700; text-align: right !important; color: #111; }
+
+.cart-subtotal th, .order-total th { font-weight: 700; text-transform: uppercase; font-size: 12px; }
+.order-total td { font-size: 24px !important; color: var(--gold); }
+
+/* SHIPROCKET & SHIPPING COMPATIBILITY */
+.woocommerce-shipping-methods, 
+#shiprocket-shipping-method,
+.shiprocket-checkout {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.woocommerce-shipping-methods li,
+.shiprocket-shipping-method li {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.woocommerce-shipping-methods input,
+.shiprocket-shipping-method input {
+  margin: 0;
+}
+
+.woocommerce-shipping-methods label,
+.shiprocket-shipping-method label {
+  font-size: 13px !important;
+  color: #333 !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  margin-bottom: 0 !important;
+  cursor: pointer;
+}
+
+#payment ul.payment_methods li {
+  margin-bottom: 20px;
+}
+
+#payment ul.payment_methods li label {
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  color: #111;
+}
+
+#payment .payment_box {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 20px;
+  font-size: 13px;
+  color: #777;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+#place_order {
+  width: 100%;
+  background: #111 !important;
+  color: #fff !important;
+  padding: 22px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 3px !important;
+  border: none !important;
+  cursor: pointer !important;
+  transition: all 0.4s;
+  margin-top: 30px;
+}
+
+#place_order:hover {
+  background: var(--gold) !important;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1100px) {
+  .checkout-grid { grid-template-columns: 1fr; gap: 40px; }
+  .order-review-wrap { position: static; width: 100%; }
+}
